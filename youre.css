@@ -1,0 +1,44 @@
+
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+
+.ota{
+    display: flex;
+    justify-content: right;
+    gap: 15px;
+}
+
+.ox{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+
+.ta{
+    display: flex;
+    justify-content: left;
+    gap: 15px;
+}
+
+
+.bo{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    margin-bottom: 30px;
+
+}
+
+
+.ot{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+   
+}
